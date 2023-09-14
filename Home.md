@@ -1,5 +1,7 @@
 Welcome to the kernel-patch-tutorial wiki!
 
+项目移至：https://github.com/xmzzz/plctlab.github.io/blob/kernel-patch-tutorial/linux/kernel-patch-tutorial.md
+
 # 提交内核补丁
 当我们准备开发并提交内核补丁时，大致有哪些环节，每个环节中一般会遇到哪些问题。
 
@@ -97,3 +99,4 @@ Welcome to the kernel-patch-tutorial wiki!
 - Documentation/process/development-process.rst
 ## 开源书籍、出版读物、高质量参考资源
 - Documentation/process/kernel-docs.rst
+
